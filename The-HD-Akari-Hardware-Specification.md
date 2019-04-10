@@ -18,7 +18,7 @@ The Akari is based exclusively on [the RaspberryPi 3 Model B+][1], so you will n
 
 ## The Monitor
 
-Any 1920×1080 monitor (not television) that the owner enjoys coding and gaming on will work. An IPS (or PLS) panel is highly preferable, and is required for proper compliance with the spec.
+Any 1920×1080 monitor (not television) that the owner enjoys coding and gaming on will work. An IPS (or PLS) panel is highly recommended.
 
 The terminal uses characters that are 12px wide and 24px tall, which gives us 160 columns and 44 rows.
 
