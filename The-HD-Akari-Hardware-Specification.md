@@ -55,6 +55,6 @@ The user will need some way to render stereo audio, but we do not need to specif
 
 ## Notes
 
-- GPIO is an important feature of the Akari system, and it is imperative that clones are designed to provide their owners with ready access to the GPIO header.
-- The hardware can be expanded (not upgraded) with HATs and other external electronics (via any available interface), without invalidating compliance.
-- The spec is only intended to provide a common platform. Owners are naturally free to use their hardware any way they wish. We only ask that they try to avoid fragmentating the community.
+GPIO is an important feature of the Akari system, and it is imperative that clones are designed to provide their owners with ready access to the GPIO header.
+
+The hardware can be expanded with HATs and other external electronics (via any available interface) without invalidating compliance. The spec is only intended to provide a common platform for the community to unite around, and should not prevent people from getting the most out of their system.
