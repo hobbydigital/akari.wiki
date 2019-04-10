@@ -5,7 +5,7 @@ Building an Akari clone is as easy as Kano. You just need a handful of readily a
 - Keyboard: **Any High Quality ANSI US Keyboard**
 - Storage: **An Offical NOOBS SD Card or a Substantially Similar Device**
 - Gamepad: **One to Four, Ideally Matching, 8BitDo SN30 or SF30 Pro Controllers**
-- Pointer: **Currently Unsupported**
+- Pointer: **Unsupported**
 - Audio: **Stereo**
 
 
