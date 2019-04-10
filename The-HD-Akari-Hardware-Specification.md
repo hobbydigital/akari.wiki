@@ -1,7 +1,7 @@
 Building an Akari clone is as easy as Kano. You just need a handful of readily available parts:
 
 - Board: **RaspberryPi 3 Model B+**
-- Display: **One IPS 1920×1080, 60Hz Monitor**
+- Display: **One IPS 1920×1080 60Hz Monitor**
 - Keyboard: **Any High Quality ANSI US Keyboard**
 - Storage: **An Offical NOOBS SD Card or a Substantially Similar Device**
 - Gamepad: **One to Four, Ideally Matching, 8BitDo SN30 or SF30 Pro Controllers**
