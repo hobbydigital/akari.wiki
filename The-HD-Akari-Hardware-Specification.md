@@ -1,4 +1,4 @@
-Building an Akari clone is as easy as Kano. You just need a few readily available parts:
+Building an Akari clone is as easy as Kano. You just need a handful of readily available parts:
 
 - Board: **RaspberryPi 3 Model B+**
 - Display: **One IPS 1920×1080, 60Hz Monitor**
