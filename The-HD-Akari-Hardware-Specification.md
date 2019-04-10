@@ -4,7 +4,7 @@ Building an Akari clone is as easy as Kano. You just need a handful of readily a
 - Display: **One IPS 1920×1080 60Hz Monitor**
 - Keyboard: **Any High Quality ANSI US Keyboard**
 - Storage: **An Offical NOOBS SD Card or a Substantially Similar Device**
-- Gamepad: **One to Four, Ideally Matching, 8BitDo SN30 or SF30 Pro Controllers**
+- Gamepad: **One to Four, Ideally Matching, 8BitDo SN30 Pro Controllers**
 - Pointer: **Unsupported**
 - Audio: **Stereo**
 
@@ -14,7 +14,6 @@ Building an Akari clone is as easy as Kano. You just need a handful of readily a
 The Akari is based exclusively on [the RaspberryPi 3 Model B+][1], so you will need that exact model.
 
 [1]: https://www.raspberrypi.org/magpi/raspberry-pi-3bplus-specs-benchmarks
-
 
 ## The Monitor
 
@@ -27,15 +26,17 @@ The terminal uses characters that are 12px wide and 24px tall, which gives us 16
 
 The keyboard is primarily used for editing code, which is primarily written using the ASCII character set. ANSI US keyboards are optimized for editing ASCII, and supporting other keyboard layouts greatly complicates things for everyone, so we opted to standardize the layout.
 
-A good mechanical keyboard is recommended, but anything the owner enjoys using is fine.
-
+A good mechanical keyboard is highly recommended, but anything the owner enjoys using is fine.
 
 ## The Gamepad Standard
 
-Adopting the 8BitDo SN30 Pro and SF30 Pro controllers effectively gives the Akari its own standardized gamepads, with a ton of interesting features, that work out the box.
+Adopting the 8BitDo SN30 Pro controller effectively gives the Akari its own standardized gamepads, with a ton of interesting features, that work out the box.
+
+![The 8BitDo SN30 Pro gamepad, from a few different angles.](http://www.8bitdo.com/images/2018/sn30pro/SN30Pro-SN.png)
 
 Supporting every commonplace controller would forever complicate software development, documentation and support for the whole community. So, while other controllers can be made to work, the community assumes your pads have the same layout, legends and features as their pads do.
 
+**Note:** You can use any (current or discontinued) version of SN30 Pro or SF30 Pro controller. They are all effectively the same.
 
 ## Mouses and Touchpads
 
