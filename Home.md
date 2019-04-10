@@ -1,0 +1,1 @@
+This is the Akari Wiki. It covers the *Hobby Digital* backstory, the *HD Akari* microcomputer and its *Apex* operating system.
