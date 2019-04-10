@@ -5,6 +5,7 @@ Building an Akari clone is as easy as Kano. You just need a handful of readily a
 - Keyboard: **Any High Quality ANSI US Keyboard**
 - Storage: **An Offical NOOBS SD Card or a Substantially Similar Device**
 - Gamepad: **One to Four, Ideally Matching, 8BitDo SN30 Pro Controllers**
+- Power: **An Official Power Supply or Better**
 - Pointer: **Unsupported**
 - Audio: **Stereo**
 
@@ -38,7 +39,15 @@ Supporting every commonplace controller would forever complicate software develo
 
 **Note:** You can use any (current or discontinued) version of SN30 Pro or SF30 Pro controller. They are all effectively the same.
 
-## Mouses and Touchpads
+
+## The Power Supply
+
+The Apex OS requires a good power supply. For example, it is configured to supply the internal USB hub with 1200mA (instead of 600mA), which can cause instability when using with cheaper mains adapters.
+
+**Note:** The RaspberryPi 3 Model B+ generally draws more power than earlier models, so a good supply is especially important.
+
+
+## Pointers
 
 When Raylib is used without X11, it does not support mouses. Apex is otherwise terminal based, so the current plan is to just use gamepads (or the keyboard) for playing games, and not support mouses at all. This decision may change.
 
