@@ -32,7 +32,8 @@ Knowing the exact resolution of the viewport in advance makes it much easier to 
 
 ## Typography
 
-It is possible to create a book for the Akari fixed typography set within regular pages, then render the book, with pairs of pages side by side. So long as a reasonably large font is used, so it does not need to be enlarged, the normal concerns about text reflow, or finding images that can adapt to different viewports, are non-existent.
+It is potentially possible to render books on the Akari that use fixed typography set within regular pages, and pairs of pages side by side. So long as a reasonably large font is used (so it does not need to be enlarged), the normal concerns about text reflow, or finding images that can adapt to different viewports, are non-existent.
+
 
 ## The Little Things
 
