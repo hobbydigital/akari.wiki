@@ -1,0 +1,1 @@
+Despite being primarily text based, in many ways, the Akari is simultaneously *more graphical* than a system based around a desktop paradigm.
