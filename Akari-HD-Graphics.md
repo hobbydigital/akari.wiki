@@ -1,6 +1,6 @@
 The Akari is able to render 2D and 3D graphics at Full HD. It uses the Raylib library, which can be used with C and CPython (and a few other languages).
 
-Despite being primarily text based, in many ways, the Akari is still *more graphical* than a system based around the desktop paradigm. Standardizing the display resolution and requiring all graphical applications to fill the framebuffer makes creating graphics a lot easier on the Akari platform.
+Despite being primarily text based, when you want to create graphics, the Akari has many advantages over a conventional system and desktop paradigm. Standardizing the display resolution and requiring all graphical applications to fill the framebuffer makes creating graphics a lot easier on the Akari platform...
 
 
 ## Pixel Art
