@@ -34,6 +34,7 @@ Knowing the exact resolution of the viewport in advance makes it much easier to 
 
 It is potentially possible to render books on the Akari that use fixed typography set within regular pages, with pairs of pages placed side by side. So long as a reasonably large font is used (so it does not need to be enlarged), the normal concerns about text reflow, or finding images that can adapt to different viewports, are non-existent.
 
+It is a current ambition to build a reader application for community documentation that uses fixed typography.
 
 ## The Little Things
 
