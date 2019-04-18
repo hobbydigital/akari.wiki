@@ -1,5 +1,7 @@
-This is the Akari Wiki. It covers the *Hobby Digital* backstory, the *HD Akari* microcomputer and its *Apex* operating system.
+Welcome to the Akari Wiki.
 
-**IMPORTANT:** Every page in this wiki assumes that you are familiar with [the project README][1]. Please do read it.
+These docs cover the **HD Akari** microcomputer and its **Apex** operating system.
+
+**IMPORTANT:** All Akari documentation assumes that you are at least familiar with [the project README][1].
 
 [1]: https://github.com/hobbydigital/akari
