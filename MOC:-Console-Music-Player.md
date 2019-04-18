@@ -6,8 +6,8 @@ MOC is a console app for listening to music. It is very easy to use, and has all
 
 On Apex, you can open MOC with the `tunes` command, which is an alias for `mocp --theme akari`.
 
-Opening MOC starts a server that will continue running in the background if you detach from it by hitting <kbd>q</kbd>) to close the interface.
+Opening MOC starts a server that will continue running in the background if you detach from it.
 
-If you enter `tunes` while the MOC server is already running, the new player instance will attach to the existing server automatically (picking up exactly where you left off).
+Hitting <kbd>q</kbd> detaches from the server and closes the player, while <kbd>Q</kbd> quits MOC, killing the server as the player is exited.
 
-You can use <kbd>Q</kbd> to quit, killing the server as the player is exited.
+If you enter `tunes` while the MOC server is already running, the new player will attach to the existing server automatically (picking up exactly where you left off).
