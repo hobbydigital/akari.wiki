@@ -4,9 +4,9 @@ MOC is a console app for listening to music. It is very easy to use, and has all
 
 [1]: https://packages.debian.org/stretch/moc
 
-![A MOC screenshot.](https://www.cleeus.de/w/media/postdata/moc-screenshot.png)
+On Apex, you can open MOC with the `tunes` command (an alias for `mocp --theme akari`). Note: The `akari` theme is nicer than the one in this screenshot (but we do not have our own image yet):
 
-On Apex, you can open MOC with the `tunes` command (an alias for `mocp --theme akari`).
+![A MOC screenshot.](https://www.cleeus.de/w/media/postdata/moc-screenshot.png)
 
 Opening MOC starts a server that will continue running in the background if you detach from it.
 
